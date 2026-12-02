@@ -15,6 +15,7 @@ return {
   { import = "astrocommunity.git.git-blame-nvim" },
   { import = "astrocommunity.lsp.lsp-signature-nvim" },
   { import = "astrocommunity.lsp.lspsaga-nvim" },
+  { import = "astrocommunity.markdown-and-latex.render-markdown-nvim" },
   { import = "astrocommunity.motion.nvim-surround" },
   { import = "astrocommunity.pack.astro" },
   { import = "astrocommunity.pack.biome" },
