@@ -1,4 +1,4 @@
-if true then return {} end -- WARN: REMOVE THIS LINE TO ACTIVATE THIS FILE
+-- if true then return {} end -- WARN: REMOVE THIS LINE TO ACTIVATE THIS FILE
 
 -- AstroCore provides a central place to modify mappings, vim options, autocommands, and more!
 -- Configuration documentation can be found with `:h astrocore`
@@ -72,6 +72,13 @@ return {
           end,
           desc = "Close buffer from tabline",
         },
+
+        -- Git Diffview shortcuts
+        ["<Leader>gd"] = { "<cmd>DiffviewOpen<cr>", desc = "Open Diffview" },
+        ["<Leader>gD"] = { "<cmd>DiffviewClose<cr>", desc = "Close Diffview" },
+        ["<Leader>gt"] = { "<cmd>DiffviewToggle<cr>", desc = "Toggle Diffview" },
+        ["<Leader>gh"] = { "<cmd>DiffviewFileHistory %<cr>", desc = "Current File History" },
+        ["<Leader>gH"] = { "<cmd>DiffviewFileHistory<cr>", desc = "Branch File History" },
 
         -- tables with just a `desc` key will be registered with which-key if it's installed
         -- this is useful for naming menus

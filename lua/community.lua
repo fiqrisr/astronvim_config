@@ -12,6 +12,7 @@ return {
   { import = "astrocommunity.ai.opencode-nvim" },
   { import = "astrocommunity.diagnostics.trouble-nvim" },
   { import = "astrocommunity.editing-support.conform-nvim" },
+  { import = "astrocommunity.git.diffview-plus-nvim" },
   { import = "astrocommunity.git.git-blame-nvim" },
   { import = "astrocommunity.lsp.lsp-signature-nvim" },
   { import = "astrocommunity.lsp.lspsaga-nvim" },
